@@ -1,0 +1,233 @@
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+html{
+  height: 100%;
+  
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+/* fontss */
+.xanh-mono-regular {
+  font-family: "Xanh Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.xanh-mono-regular-italic {
+  font-family: "Xanh Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+:root{
+  --text-color:#111210FF;
+  --dark-green:#6f746aFF;
+  --light-green:#d5da7eFF;
+  --pink:#ffe1f1FF;
+  --creme:#fffbf0FF;
+}
+body {
+  height: 100%;
+  font-family: "Xanh Mono";
+  text-transform: uppercase;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  .main-title{
+      display: flex;
+      justify-content: center;
+      padding-top: 67px;
+  }
+}
+.wrapper{
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+a{
+  text-decoration: none;
+  :hover{
+        color: var(--pink);
+      }
+}
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+/* footer styling */
+/* ADD RESPONSIVENESS */
+footer{
+  background-color: #6f746a;
+  max-height: 431px;
+  padding: 28px 122.5px 46px;
+
+  h1,h2,h3,p, a{
+    color: var(--pink);
+  }
+
+  h2{
+    font-size: 36px;
+  }
+  .top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  
+  .left-side{
+    display: flex;
+    justify-content: space-between;
+    width: 595px;
+
+    .portfolio-pic{
+      img{
+      border-radius: 2em;
+      width: 100%;
+      height: auto;
+      max-height: 250px;
+      }
+    }
+    .lets-connect{
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 317px;
+      h1{
+        font-size: 36px;
+      }
+    }
+    .connect-icons{
+      display: flex;
+      flex-direction: row;
+      justify-content:space-between;
+    }
+  }
+
+  .right-side{
+    width: 381px;
+    display: flex;
+    flex-direction: column;
+    .site-map{
+      display:flex;
+      flex-direction: row;
+      justify-content: space-between;
+  
+    }
+  }
+  
+}
+
+/* todo: the words here must be touching the botton */
+.bottom{ 
+  display: flex;
+  justify-content:center;
+  padding-top: 91px;
+}
+}
+
+/* nav styling */
+nav{
+  ul{
+  font-size: 26px;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 50px 181px;
+  }
+  a{
+    color: var(--dark-green);
+    /* fix transition here! */
+    transition: all .2s;
+    transition-property: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    transition-behavior: normal;
+  }
+  a:hover{
+    /* add a shadow animation over the words, so its more visible [i.e. a pink sliding shadow over the words] */
+    color: var(--pink);
+  }
+  a:active{
+    color: var(--text-color);
+  }
+}
+
+  /* homepage project styling */
+  
+#scroll-through-projects{
+  margin-bottom: 10em;
+  .home-page-project-card-left, .home-page-project-card-right{
+    .img-placeholder{
+      background-color: var(--dark-green);
+      width: 449px;
+      height: 285px;
+    }
+     .home-page-project-card-info{
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 55px;
+      width: 106px;
+    }
+    display: flex;
+    flex-direction: row;
+    gap: 3em;
+  }
+    /* .home-page-project-card-left{
+    /* max-width: 691px;
+    max-height: 285px; */
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    align-content: stretch;
+    justify-content: start;
+    column-gap: 50px;
+ 
+    .home-page-project-card-right{
+      padding-right:216px;
+      padding-top: 150px;
+    }
+
+    .home-page-project-card-left{
+      padding-left:216px;
+      padding-top: 150px;
+    }
+
+}
+  
