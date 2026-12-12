@@ -228,6 +228,26 @@ nav{
       padding-left:216px;
       padding-top: 150px;
     }
+}
 
+/* main projects styling */
+#all-projects{
+  .project-card{
+    padding: 2em;
+    width: 449px;
+    .img{
+      background-color: var(--dark-green);
+      width: 449px;
+      height: 285px;
+    }
+    .project-card-info{
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      h3{
+        width: 155px;
+      }
+    }
+  }
 }
   
